@@ -1,0 +1,21 @@
+{
+	"name": "bases-nodejs",
+	"version": "1.0.0",
+	"description": "Esta es mi primera aplicación real de Node",
+	"main": "app.js",
+	"scripts": {
+		"test": "echo \"Error: no test specified\" && exit 1",
+		"start": "node src/app.js",
+		"dev": "node --watch src/app.js",
+		"start:dev": "echo 'Hola mundo desde dev' ",
+		"start:stag": "echo 'Hola mundo desde dev' "
+	},
+	"author": "José Luis Olemar",
+	"license": "MIT",
+	"devDependencies": {},
+	"dependencies": {
+		"axios": "1.4.0",
+		"get-age": "1.0.1",
+		"uuid": "9.0.0"
+	}
+}
